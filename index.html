@@ -158,6 +158,11 @@ footer .hubline a:hover,footer .hubline a:focus-visible{color:var(--tile)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.train{animation:none;left:18%}.gate{transition:none}}
 @media(max-width:480px){.sheet{padding:1.1rem .9rem}.sheet h2{font-size:1.65rem}nav a{padding:0 .55rem}}
 /* 본문은 양쪽 맞춤(2026-12-07 제작자). 가운데·오른쪽으로 둔 곳은 그대로다 */
+.bonds{list-style:none;margin:1rem 0 .6rem;padding:0;display:flex;flex-wrap:wrap;gap:.35rem}
+.bonds li{flex:1 1 0;min-width:4.2rem;display:flex;flex-direction:column;align-items:center;padding:.55rem .2rem .45rem;background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--dusk);border-radius:6px}
+.bonds .em{font-size:1.7rem;line-height:1.2}
+.bonds .nm{font-size:.86rem;margin-top:.2rem;color:var(--dim)}
+.key{font-size:.95rem;color:var(--dim)}
 body{text-align:justify}
 </style>
 </head>
@@ -195,6 +200,7 @@ body{text-align:justify}
     <li><a href="#people">등장인물</a></li>
     <li><a href="#start">시작</a></li>
     <li><a href="#numbers">숫자</a></li>
+    <li><a href="#bonds">관계</a></li>
     <li><a href="#play">할 수 있는 일</a></li>
   </ul>
   <span class="play" aria-disabled="true">공개 예정</span>
@@ -365,7 +371,16 @@ body{text-align:justify}
 <li><h3>선로</h3><p>선로를 비운 나라의 수(0~6)입니다.</p><dl><dt>오르내림</dt><dd>한 나라가 선로 위에 지은 것을 치울 때만 오릅니다.</dd><dt>높고 낮을 때</dt><dd>오를수록 다른 나라가 술렁입니다.</dd></dl></li>
 <li><h3>막차</h3><p>막차가 순환선 한 바퀴를 도는 데 걸리는 시간입니다.</p><dl><dt>오르내림</dt><dd>날이 갈수록 늡니다. 줄어드는 날은 드뭅니다.</dd><dt>높고 낮을 때</dt><dd>이 세계의 시계입니다. 길어질수록 좋지 않습니다.</dd></dl></li>
   </ul>
-  <pre>[스탯]: 진권 24｜기력 72(+10 끼니)｜신용 13｜선로 0｜막차 440분</pre>
+  <pre>[스탯]: 진권 24｜기력 72(+10 끼니)｜신용 13｜선로 0｜막차 435분</pre>
+  <p>엔딩 열 가지도 이 기록을 봅니다. 조건은 적지 않습니다. 엔딩은 100턴쯤부터 열립니다.</p>
+</section>
+
+<section class="sheet" id="bonds">
+  <h2><small>기록</small>관계의 변화</h2>
+  <p>기록의 [인연] 줄에는 말을 나눈 사람마다 이모지가 하나씩 붙습니다. 그 사람이 당신을 보는 마음입니다. 처음 칸은 사람마다 다르고, 대개 경계나 탐색이나 중립에서 시작합니다. 말이나 선물로는 움직이지 않습니다. 위기를 같이 넘기거나, 비밀을 나누거나, 약속을 지킬 때 한 칸씩 달라집니다. 하루에 한 칸까지입니다.</p>
+  <ol class="bonds"><li><span class="em">😡</span><span class="nm">적대</span></li><li><span class="em">😒</span><span class="nm">냉담</span></li><li><span class="em">🔒</span><span class="nm">경계</span></li><li><span class="em">🤔</span><span class="nm">탐색</span></li><li><span class="em">😐</span><span class="nm">중립</span></li><li><span class="em">🙂</span><span class="nm">호감</span></li><li><span class="em">🤝</span><span class="nm">신뢰</span></li><li><span class="em">😳</span><span class="nm">연모</span></li><li><span class="em">🥰</span><span class="nm">사랑</span></li></ol>
+  <p class="key">🗝️ 이 사람은 당신에게 숨겨 둔 얼굴을 보였습니다. 한 번 붙으면 떨어지지 않고, 연모 위로는 이 열쇠가 있어야 오릅니다.</p>
+  <pre>[인연]: 지정석😐｜부나비🙂｜이미루😒</pre>
 </section>
 
 <section class="sheet" id="play">
